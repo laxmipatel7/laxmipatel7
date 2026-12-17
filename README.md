@@ -11,11 +11,6 @@ I'm interested in **Competitive Programming, Data Structures & Algorithms, and F
 - **Backend & Databases:** Node.js, Express.js, MongoDB, SQL
 - **Core CS:** Data Structures & Algorithms, OOP, Operating Systems, Computer Networks
 
-## 🚀 Featured Project
-
-### [Codyssey – Quest for Logic](https://codyssey-quest-for-logic.vercel.app/)
-A gamified DSA learning platform designed to make practicing problem-solving more engaging.
-
 ## 🏆 Achievements
 
 - **Best Fresher Coder Girls** – Aproksha
