@@ -1,6 +1,6 @@
 # Hi, I'm Laxmi Patel 👋
 
-🎓 **IT Student at IIIT Allahabad** | Aspiring Software Developer
+🎓 **IT Student at IIIT Allahabad** |
 
 I'm interested in **Competitive Programming, Data Structures & Algorithms, and Full-Stack Development**. I enjoy solving problems, building practical applications, and exploring new technologies.
 
