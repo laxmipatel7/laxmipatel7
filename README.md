@@ -20,3 +20,5 @@ I'm interested in **Competitive Programming, Data Structures & Algorithms, and F
 
 - [GitHub](https://github.com/laxmipatel7)
 - [LinkedIn](https://www.linkedin.com/in/laxmi-patel-5102a43a2/)
+- [CodeForces](https://codeforces.com/profile/S.shashi_7)
+
